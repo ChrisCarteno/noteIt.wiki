@@ -1,20 +1,12 @@
- store = {
- session: {},
-
- notebooks: {
-
- notebook for this. 
-
-   notebookId: {
-
-   ...notebookData,
-
-            notes: {...normalizedNotes}
-
-        },
-
-        optionalOrderedList: []
-
+store = {
+    session: {},
+    notebooks: {
+        notebookId:{
+            ..notebookData,
+            notes: {
+                notedata,
+                userDate
+            },
+             optionalOrderedList: []
     }
-
 }
