@@ -1,13 +1,13 @@
  store = {
  session: {},
 
-    notebooks: {
+ notebooks: {
 
  notebook for this. 
 
-        notebookId: {
+   notebookId: {
 
-            ...notebookData,
+   ...notebookData,
 
             notes: {...normalizedNotes}
 
