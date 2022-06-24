@@ -1,9 +1,9 @@
-store = {
-session: {},
+ store = {
+ session: {},
 
     notebooks: {
 
-notebook for this. 
+ notebook for this. 
 
         notebookId: {
 
