@@ -1,6 +1,6 @@
 
-
 store = {
+
     session: {},
     notebooks: {
         notebookId:{
